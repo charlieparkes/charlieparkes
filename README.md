@@ -1,16 +1,27 @@
 ### Hi there 👋
 
-<!--
-**charlieparkes/charlieparkes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Charlie Mathews** (`charlieparkes`), a Staff Software Engineer in the United States.
 
-Here are some ideas to get you started:
+I'm a highly resourceful software engineer and team lead responsible for mentoring developers, advancing long-term strategy, and designing thoughtful, robust architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+
+### Quanata
+San Francisco, CA · Remote · Full-time
+
+**Staff Software Engineer** · May 2022 – Present
+
+### Apex Fintech Solutions
+Chicago, IL · Remote · Full-time
+
+**Software Engineer** · Apr 2021 – May 2022
+
+### Tovala
+Chicago, IL · Remote · Full-time
+
+**Software Engineer** · Aug 2020 – Mar 2021
+
+### Mintel
+Chicago, IL · Hybrid · Full-time
+
+**Lead Software Engineer** · Sep 2016 – Aug 2020
