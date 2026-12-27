@@ -13,34 +13,21 @@ San Francisco, CA · Remote · Full-time
 
 **Senior Software Engineer** · May 2022 – Apr 2025
 
-Data-driven behavior fuels better lives. Telematics-based insurance solutions built with Golang and gRPC. A State Farm company.
-
-Skills: gRPC, Postgres, Golang, Distributed Systems
+Telematics-based insurance (insurtech). A State Farm company.
 
 ### Apex Fintech Solutions
 Chicago, IL · Remote · Full-time
 
 **Software Engineer** · Apr 2021 – May 2022
 
-Democratizing investing by building frictionless, real-time, scalable software using Golang, Kafka, & gRPC.
-
-- Built high-performance ledger with real-time position, cost basis, and clearing of US equities.
-- Ingestion and management of equities (stocks, mutual funds) from IDC, Schwab.
-- Some exposure to corporate actions.
-
-Skills: Kafka, gRPC, Golang, Postgres
+Real-time US equities clearing and investing software (fintech).
 
 ### Tovala
 Chicago, IL · Remote · Full-time
 
 **Software Engineer** · Aug 2020 – Mar 2021
 
-Serving meals that cook themselves.
-
-- Built subscription, invoicing, and rating systems integrating with Stripe, Paypal in Golang.
-- Recommended meals to customers using cosine similarity and sentence vectorisation.
-
-Skills: Postgres, Golang
+Connected meal delivery that cooks itself (food tech).
 
 ### Mintel
 Chicago, IL · Hybrid · Full-time
@@ -49,4 +36,4 @@ Chicago, IL · Hybrid · Full-time
 
 **Software Engineer** · Sep 2016 – Jan 2018
 
-Skills: Terraform, Postgres, Python, Golang
+Market intelligence and research.
