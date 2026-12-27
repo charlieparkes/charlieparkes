@@ -9,31 +9,19 @@ I'm a highly resourceful software engineer and team lead responsible for mentori
 ### Quanata
 San Francisco, CA · Remote · Full-time
 
-**Staff Software Engineer** · Apr 2025 – Present
-
-**Senior Software Engineer** · May 2022 – Apr 2025
-
-Telematics-based insurance (insurtech). A State Farm company.
+**Staff Software Engineer** · May 2022 – Present
 
 ### Apex Fintech Solutions
 Chicago, IL · Remote · Full-time
 
 **Software Engineer** · Apr 2021 – May 2022
 
-Real-time US equities clearing and investing software (fintech).
-
 ### Tovala
 Chicago, IL · Remote · Full-time
 
 **Software Engineer** · Aug 2020 – Mar 2021
 
-Connected meal delivery that cooks itself (food tech).
-
 ### Mintel
 Chicago, IL · Hybrid · Full-time
 
-**Lead Software Engineer** · Jan 2018 – Aug 2020
-
-**Software Engineer** · Sep 2016 – Jan 2018
-
-Market intelligence and research.
+**Lead Software Engineer** · Sep 2016 – Aug 2020
